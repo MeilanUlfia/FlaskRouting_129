@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Mahasiswa</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2b0f54, #4a044e);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            padding: 30px 40px;
+            border-radius: 14px;
+            width: 350px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .login-card h2 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #f5d0fe;
+        }
+
+        .login-card p {
+            text-align: center;
+            font-size: 14px;
+            color: #e9d5ff;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-size: 14px;
+            color: #fbcfe8;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #a855f7;
+            font-size: 14px;
+            background-color: rgba(0, 0, 0, 0.3);
+            color: #f5d0fe;
+        }
+
+        input[type="text"]::placeholder {
+            color: #e9d5ff;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(135deg, #c026d3, #a855f7);
+            border: none;
+            color: white;
+            font-size: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: linear-gradient(135deg, #a855f7, #c026d3);
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #fbcfe8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Login Mahasiswa</h2>
+
+        <form action="/login" method="post">
+            <label>Nama Mahasiswa</label>
+            <input type="text" name="nm" placeholder="Masukkan nama Anda" required>
+
+            <input type="submit" value="Login">
+        </form>
+    </div>
+
+</body>
+</html>
